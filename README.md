@@ -1,3 +1,18 @@
+## 📊 Dashboard preview
+<p align ="center" >
+  <img src="SALES OF SUPER MARKET.png" width="800">
+</p>
+
+
+
+
+
+
+
+
+
+
+
 # 📊 Power BI Sales Dashboard
 
 This project is a **Sales Analysis Dashboard** built using **Power BI**.  
